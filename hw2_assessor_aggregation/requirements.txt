@@ -1,0 +1,6 @@
+crowd-kit==1.4.2
+matplotlib==3.10.8
+numpy==2.5.5
+pandas==2.2.3
+scikit-learn==1.9.1
+notebook>=7,<8
