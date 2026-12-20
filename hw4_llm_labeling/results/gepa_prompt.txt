@@ -1,0 +1,6 @@
+Label each store support ticket by its main request.
+PAYMENT — payment, payment method, charge, or confirmation of a payment.
+DELIVERY — where or when the item arrives, address, carrier, or pickup method.
+REFUND — returning an item or money, refund or return policy, or status.
+OTHER — other requests, such as product information, account, app, or repair.
+Choose the class based on the action the customer expects from support.
